@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://bwj1mendnmse6" path="res://Game Logic/LevelLogic.tscn" id="1_cmuka"]
 [ext_resource type="PackedScene" uid="uid://ddivxkymsyn5l" path="res://Game Logic/player/player.tscn" id="2_ogrkw"]
 [ext_resource type="AudioStream" uid="uid://c1fnxnwm3jgs" path="res://assets/Hymne.mp3" id="3_dufhd"]
-[ext_resource type="PackedScene" uid="uid://bdlfemy3y37vg" path="res://Game Logic/area of control/circulation pattern/new_area.tscn" id="4_5sp7a"]
+[ext_resource type="PackedScene" uid="uid://bdlfemy3y37vg" path="res://Game Logic/area of control/circulation pattern/area_hex.tscn" id="4_5sp7a"]
 [ext_resource type="PackedScene" uid="uid://bqvpjl1547vv" path="res://Trash/base_cannon.tscn" id="5_f7ybc"]
 [ext_resource type="PackedScene" uid="uid://d2wcn654xcuc4" path="res://Trash/base_fountain.tscn" id="6_epbw2"]
 [ext_resource type="Material" uid="uid://bg35bikh888o2" path="res://Trash/grid_material_buildings.tres" id="7_cmuka"]

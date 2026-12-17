@@ -5,6 +5,7 @@ class_name LevelLogic
 @export var enemy_squad : PackedScene
 #var player = get_tree().get_first_node_in_group("Player")
 @onready var player: Node3D = $Player
+var truc : int
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
